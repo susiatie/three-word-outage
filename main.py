@@ -1,4 +1,5 @@
 # Three-word production outage alert plus a parenthetical reason.
+# Dave's inbox remains the real production database.
 from pathlib import Path
 
 ALERT_WORDS = ["Certificate", "Expired", "Again"]
